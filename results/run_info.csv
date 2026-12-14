@@ -1,0 +1,3 @@
+setting,claims,providers,eligible,development,test,chosen,planted_per_draw_test
+outpatient,779537,6291,3539,2460,1079,local_outlier_factor,22
+inpatient,66705,2675,809,567,242,local_outlier_factor,5
