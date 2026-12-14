@@ -1,0 +1,9 @@
+*.csv
+!results/*_development.csv
+!results/*_test.csv
+!results/*_recovery.csv
+!results/run_info.csv
+*.zip
+__pycache__/
+*.egg-info/
+.pytest_cache/
